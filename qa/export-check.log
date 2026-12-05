@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/study-116-comparison-kimi-k2.5-bash-hypo-k5.json" website/dist/data.json
+exit 0
+export check PASS (2 comparisons)
+

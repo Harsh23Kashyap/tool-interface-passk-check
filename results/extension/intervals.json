@@ -1,0 +1,533 @@
+{
+ "resamples": 10000,
+ "seed": 116,
+ "margin": 0.03,
+ "by_actor": {
+  "kimi-k2.5": {
+   "5": {
+    "atomic-common": {
+     "delta": 0.01446886446886447,
+     "ci95": [
+      -0.02991452991452992,
+      0.061050061050061055
+     ],
+     "class": "unresolved",
+     "discordant_instances": 8,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-search": {
+     "delta": -0.03131868131868132,
+     "ci95": [
+      -0.08064713064713065,
+      0.011416361416361417
+     ],
+     "class": "unresolved",
+     "discordant_instances": 12,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": -0.00750915750915751,
+     "ci95": [
+      -0.0471916971916972,
+      0.02960927960927961
+     ],
+     "class": "unresolved",
+     "discordant_instances": 11,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.021794871794871797,
+     "ci95": [
+      -0.05451770451770452,
+      0.007692307692307693
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.0242979242979243,
+     "ci95": [
+      -0.07002442002442003,
+      0.01666666666666667
+     ],
+     "class": "unresolved",
+     "discordant_instances": 11,
+     "instances": 65,
+     "loo_flip": false
+    }
+   },
+   "7": {
+    "atomic-common": {
+     "delta": 0.01282051282051282,
+     "ci95": [
+      -0.03487179487179487,
+      0.06051282051282051
+     ],
+     "class": "unresolved",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-search": {
+     "delta": -0.030897435897435897,
+     "ci95": [
+      -0.08961538461538462,
+      0.021538461538461538
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": -0.004615384615384616,
+     "ci95": [
+      -0.053974358974358976,
+      0.042820512820512815
+     ],
+     "class": "unresolved",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.01987179487179487,
+     "ci95": [
+      -0.06102564102564102,
+      0.017051282051282052
+     ],
+     "class": "unresolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.02076923076923077,
+     "ci95": [
+      -0.07474358974358974,
+      0.031025641025641024
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": false
+    }
+   },
+   "9": {
+    "atomic-common": {
+     "delta": 0.013846153846153847,
+     "ci95": [
+      -0.03384615384615385,
+      0.06153846153846154
+     ],
+     "class": "unresolved",
+     "discordant_instances": 5,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-search": {
+     "delta": -0.03076923076923077,
+     "ci95": [
+      -0.10153846153846155,
+      0.038461538461538464
+     ],
+     "class": "unresolved",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": -0.001538461538461538,
+     "ci95": [
+      -0.06,
+      0.055384615384615386
+     ],
+     "class": "unresolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.016923076923076926,
+     "ci95": [
+      -0.06923076923076923,
+      0.026153846153846153
+     ],
+     "class": "unresolved",
+     "discordant_instances": 5,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.016923076923076926,
+     "ci95": [
+      -0.08307692307692308,
+      0.04153846153846154
+     ],
+     "class": "unresolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": false
+    }
+   }
+  },
+  "sonnet4.5": {
+   "5": {
+    "atomic-common": {
+     "delta": 0.016849816849816852,
+     "ci95": [
+      -0.028449328449328452,
+      0.06648351648351648
+     ],
+     "class": "unresolved",
+     "discordant_instances": 11,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.01800976800976801,
+     "ci95": [
+      -0.02600732600732601,
+      0.06715506715506715
+     ],
+     "class": "unresolved",
+     "discordant_instances": 15,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": 0.01978021978021978,
+     "ci95": [
+      -0.012148962148962151,
+      0.05366300366300367
+     ],
+     "class": "unresolved",
+     "discordant_instances": 10,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-scratchpad": {
+     "delta": -0.016666666666666666,
+     "ci95": [
+      -0.05262515262515263,
+      0.015873015873015876
+     ],
+     "class": "unresolved",
+     "discordant_instances": 11,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.0126984126984127,
+     "ci95": [
+      -0.060134310134310136,
+      0.037789987789987795
+     ],
+     "class": "unresolved",
+     "discordant_instances": 15,
+     "instances": 65,
+     "loo_flip": false
+    }
+   },
+   "7": {
+    "atomic-common": {
+     "delta": 0.026666666666666665,
+     "ci95": [
+      -0.02358974358974359,
+      0.0814102564102564
+     ],
+     "class": "unresolved",
+     "discordant_instances": 10,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.03282051282051282,
+     "ci95": [
+      -0.01628205128205128,
+      0.08807692307692307
+     ],
+     "class": "unresolved",
+     "discordant_instances": 12,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": 0.020769230769230766,
+     "ci95": [
+      -0.003846153846153846,
+      0.050897435897435894
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-scratchpad": {
+     "delta": -0.01012820512820513,
+     "ci95": [
+      -0.050256410256410255,
+      0.026538461538461535
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "py-interface": {
+     "delta": -0.003974358974358973,
+     "ci95": [
+      -0.05846153846153846,
+      0.05512820512820513
+     ],
+     "class": "unresolved",
+     "discordant_instances": 15,
+     "instances": 65,
+     "loo_flip": true
+    }
+   },
+   "9": {
+    "atomic-common": {
+     "delta": 0.03076923076923077,
+     "ci95": [
+      -0.026153846153846153,
+      0.09076923076923077
+     ],
+     "class": "unresolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.043076923076923075,
+     "ci95": [
+      -0.013846153846153847,
+      0.10615384615384615
+     ],
+     "class": "unresolved",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-hypo": {
+     "delta": 0.01846153846153846,
+     "ci95": [
+      0.0,
+      0.050769230769230775
+     ],
+     "class": "unresolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-scratchpad": {
+     "delta": -0.0030769230769230765,
+     "ci95": [
+      -0.047692307692307694,
+      0.04
+     ],
+     "class": "unresolved",
+     "discordant_instances": 5,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "py-interface": {
+     "delta": -4.2700885562506023e-19,
+     "ci95": [
+      -0.0676923076923077,
+      0.07076923076923076
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": true
+    }
+   }
+  },
+  "qwen3-coder-30b": {
+   "5": {
+    "atomic-common": {
+     "delta": 0.05946275946275947,
+     "ci95": [
+      0.009096459096459095,
+      0.11923076923076924
+     ],
+     "class": "resolved",
+     "discordant_instances": 10,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.0047008547008547015,
+     "ci95": [
+      -0.01800976800976801,
+      0.03467643467643468
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-hypo": {
+     "delta": -0.00634920634920635,
+     "ci95": [
+      -0.033638583638583644,
+      0.0184981684981685
+     ],
+     "class": "unresolved",
+     "discordant_instances": 10,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.016666666666666666,
+     "ci95": [
+      -0.040903540903540904,
+      0.0007936507936507937
+     ],
+     "class": "unresolved",
+     "discordant_instances": 9,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.030280830280830284,
+     "ci95": [
+      -0.06190476190476191,
+      -0.004151404151404152
+     ],
+     "class": "resolved",
+     "discordant_instances": 12,
+     "instances": 65,
+     "loo_flip": false
+    }
+   },
+   "7": {
+    "atomic-common": {
+     "delta": 0.0667948717948718,
+     "ci95": [
+      0.011153846153846155,
+      0.1321794871794872
+     ],
+     "class": "resolved",
+     "discordant_instances": 8,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.007948717948717949,
+     "ci95": [
+      -0.014487179487179487,
+      0.04217948717948718
+     ],
+     "class": "unresolved",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-hypo": {
+     "delta": 0.0016666666666666668,
+     "ci95": [
+      -0.019999999999999997,
+      0.028717948717948714
+     ],
+     "class": "tie",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.010128205128205128,
+     "ci95": [
+      -0.024615384615384612,
+      0.0
+     ],
+     "class": "tie",
+     "discordant_instances": 7,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.024615384615384612,
+     "ci95": [
+      -0.052564102564102565,
+      -0.003461538461538461
+     ],
+     "class": "resolved",
+     "discordant_instances": 10,
+     "instances": 65,
+     "loo_flip": false
+    }
+   },
+   "9": {
+    "atomic-common": {
+     "delta": 0.07384615384615384,
+     "ci95": [
+      0.013846153846153847,
+      0.13846153846153847
+     ],
+     "class": "resolved",
+     "discordant_instances": 6,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "bash-search": {
+     "delta": 0.012307692307692308,
+     "ci95": [
+      -0.006153846153846154,
+      0.046153846153846156
+     ],
+     "class": "unresolved",
+     "discordant_instances": 3,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-hypo": {
+     "delta": 0.010769230769230769,
+     "ci95": [
+      -0.006153846153846154,
+      0.04
+     ],
+     "class": "unresolved",
+     "discordant_instances": 3,
+     "instances": 65,
+     "loo_flip": true
+    },
+    "bash-scratchpad": {
+     "delta": -0.003076923076923077,
+     "ci95": [
+      -0.007692307692307693,
+      0.0
+     ],
+     "class": "tie",
+     "discordant_instances": 2,
+     "instances": 65,
+     "loo_flip": false
+    },
+    "py-interface": {
+     "delta": -0.01846153846153846,
+     "ci95": [
+      -0.04923076923076923,
+      -0.0015384615384615385
+     ],
+     "class": "resolved",
+     "discordant_instances": 4,
+     "instances": 65,
+     "loo_flip": false
+    }
+   }
+  }
+ },
+ "primary": {
+  "pairs": 10,
+  "resolved": 0,
+  "tie": 0,
+  "unresolved": 10
+ },
+ "positive_control_resolved": true
+}

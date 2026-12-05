@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Tool interfaces and coding-agent consistency: a re-scoring</title>
+  <meta name="description" content="A re-scoring of the released outcomes of The Devil Is in the Interface, with a bench for comparing one tool setup with BashOnly.">
+  <script type="module" crossorigin src="/tool-interface-passk-check/assets/main-BVgueYK2.js"></script>
+  <link rel="stylesheet" crossorigin href="/tool-interface-passk-check/assets/main-CDpsSsVG.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent re-scoring of released agent outcomes</p>
+    <h1>Does the tool interface change how consistently a coding agent passes?</h1>
+  </header>
+  <main id="main">
+    <div class="sheet">
+      <section class="sheet-paper" aria-labelledby="paper-h">
+        <h2 id="paper-h">The paper: six tool setups, three models, 65 instances</h2>
+        <p>"The Devil Is in the Interface" (arXiv 2608.11386, COLM 2026) gives one coding agent six tool setups of matched capability: BashOnly, Atomic, NLSearch, Python, HypoTrack and Scratchpad. It runs three actor models, Qwen3Coder-30B, Kimi-K2.5 and Sonnet-4.5, on 65 SWE-bench Live instances, 10 times each, and scores consistency with pass^k: the chance that k runs drawn from the 10 all pass.</p>
+        <p>The paper reports that the tool setup changes consistency, and its largest gain is Atomic tools for Qwen3Coder-30B. It prints no confidence intervals for the differences between setups.</p>
+        <h3>Reproduction: Table 2 from the released outcomes</h3>
+        <p>Released-output replay: 54 of 54 Table 2 values match at 3 decimals. No agent was run here; every number re-scores the authors' released pass and fail outcomes.</p>
+      </section>
+      <section class="sheet-ours" aria-labelledby="ours-h">
+        <h2 id="ours-h">Our re-scoring: Kimi-K2.5 and Sonnet-4.5 at pass^5</h2>
+        <p class="lead">For Kimi-K2.5 and Sonnet-4.5, 0 of 10 pass^5 differences against BashOnly have a 95 percent paired bootstrap interval that excludes zero, over the paper's 65 instances.</p>
+        <p>None of the 10 is a tie: no interval fits inside the plus or minus 0.03 margin. At this sample size the setups cannot be ranked for these two models.</p>
+        <h3>Control: Qwen3Coder-30B Atomic at pass^5</h3>
+        <p>Positive control: Qwen3Coder-30B Atomic minus BashOnly at pass^5 is 0.0595 with interval 0.0091 to 0.1192, resolved. The same method finds the paper's largest gap.</p>
+        <h3>Saved example: Kimi-K2.5 NLSearch against BashOnly at pass^5</h3>
+        <p>The widest primary gap, Kimi-K2.5 NLSearch minus BashOnly, is -0.031 with interval -0.081 to 0.011.</p>
+        <p><a class="action" href="#bench" id="open-example">Open this pair in the bench</a></p>
+      </section>
+    </div>
+
+    <div class="app-slot">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The chart and the bench need the file data.json from this site.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="block" aria-labelledby="chart-h">
+        <h2 id="chart-h">pass^5 differences against BashOnly, all three models, 65 instances</h2>
+        <p class="note">Each line is a 95 percent paired bootstrap interval over instances; the dot is the observed difference. The shaded band is the 0.03 tie margin. The pair open in the bench is drawn in the accent colour.</p>
+        <div class="scroll-region" role="region" aria-label="Interval chart" tabindex="0" id="chart"></div>
+      </section>
+
+      <section class="block" id="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h">Bench: one tool setup against BashOnly, per instance</h2>
+        <p class="note">Pick a model, a setup and k. Each row is one instance with a disagreement at that k: 10 cells for BashOnly, then 10 for the setup; a filled cell is a passing run. Pin a pair to compare it with another, then export the record; tools/check_export.py recomputes every difference from the exported cells.</p>
+        <div class="controls">
+          <label>Model <select id="actor"></select></label>
+          <label>Setup <select id="setup"></select></label>
+          <label>k <select id="k"></select></label>
+        </div>
+        <div class="readout" id="readout" aria-live="polite"></div>
+        <div class="bench-actions">
+          <button type="button" id="pin">Pin for comparison</button>
+          <button type="button" id="play">Step through</button>
+          <span id="playstate" class="note">paused</span>
+          <button type="button" id="export">Export record</button>
+        </div>
+        <div id="compare" class="compare" aria-live="polite"></div>
+        <div class="scroll-region strips" role="region" aria-label="Rollout strips" tabindex="0" id="strips"></div>
+      </section>
+    </div>
+    </div>
+
+    <section class="block disclosures" aria-labelledby="more-h">
+      <h2 id="more-h">Method, extension, limits and sources</h2>
+      <details>
+        <summary>Paper method in plain terms</summary>
+        <p>Each setup changes only the tools the agent can call, not the model or the task. For every instance, model and setup the agent runs 10 times and hidden tests decide each run. pass^k for one instance is C(c, k) / C(10, k), where c is the number of passing runs, and the paper averages it over the 65 instances (its Eq. 2).</p>
+      </details>
+      <details>
+        <summary>Extension at pass^5, pass^7 and pass^9: paired bootstrap over instances</summary>
+        <p>We resampled the 65 instances with replacement 10,000 times, keeping each instance's BashOnly and setup outcomes together, and classed each difference as resolved (interval excludes zero), tie (interval inside the 0.03 margin) or unresolved. The plan and the hypothesis (0 to 2 of 10 resolved) were sealed before the run.</p>
+        <p>The primary gap closest to resolving, Sonnet-4.5 HypoTrack minus BashOnly, is +0.020 with interval -0.012 to 0.054.</p>
+        <p>Each of the 10 primary pairs differs on 8 to 15 of the 65 instances.</p>
+        <p>At pass^7 and pass^9, all 20 Kimi-K2.5 and Sonnet-4.5 deltas are also unresolved.</p>
+      </details>
+      <details>
+        <summary>Checks: separate validator and clean rerun</summary>
+        <p>A separately written validator passed 18 of 18 checks, rejected 8 of 8 deliberate corruptions and found the same 0 of 10.</p>
+        <p>A clean rerun with the same seed matched 323 of 323 fields exactly.</p>
+      </details>
+      <details>
+        <summary>Limits and unrun work</summary>
+        <p>This is about the paper's own 65 instances. Unresolved does not mean equal: it means this sample cannot rank the setups for Kimi-K2.5 and Sonnet-4.5. Instances are resampled and rollouts are not. The agent runs and hidden-test labels are taken as released.</p>
+        <p>Repository-level clustering over 25 repositories, the 30-rollout Table 4 replay and a different-seed rerun are unrun.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Paper: <a href="https://arxiv.org/abs/2608.11386">arXiv 2608.11386</a>, Xiangzhe Xu, Hamidreza Saghir, Qianhui Wu, Marc-Alexandre Côté, Tong Wang, Kiran Lakkaraju, Kexin Pei and Xiangyu Zhang.</li>
+          <li>Code and released outcomes: <a href="https://github.com/XZ-X/tool-arch-study">github.com/XZ-X/tool-arch-study</a>. The repository and its data archive state no license; the code used here is our own reimplementation of Eq. 2.</li>
+          <li>Design audit list: Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/tool-interface-passk-check">Source and supplied research evidence</a></p></body>
+</html>

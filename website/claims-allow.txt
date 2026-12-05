@@ -1,0 +1,6 @@
+# Structural numbers that are not results: arXiv id, venue year, bootstrap resample count, licence version (CC BY 4.0).
+2608.11386
+2608
+2026
+10000
+4.0

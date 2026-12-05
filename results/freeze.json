@@ -1,0 +1,12 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T01:52:11+0530",
+ "files": {
+  "PROTOCOL.md": "9959519e9c9620cb7ae8152110a58bedd2f1526a075f6374b432b7dccb69fe78",
+  "environment/pyproject.toml": "28581d79e0baeecb00385035f3b760a14cc0c575f8312c4cabfc9179297dffd6",
+  "environment/uv.lock": "ea063707f8caa6ccdc48cd8df52604ea8c63c906bdc606be036c074b20e0ffca",
+  "scripts/run_extension.py": "4da2c9601c73f88df1d3b384d9635b0faac99458016542230fc70c155fe1bde0",
+  "src/passk.py": "ece020a14899012ba82d691fee22a898f1f6c410efa3a33fff020181ba9b9b5c",
+  "tests/test_passk.py": "d605a3dd2a0af6ae1d451a2bf7013ae36e392b64abbde0b1657d8cdb45dc0c5c"
+ }
+}

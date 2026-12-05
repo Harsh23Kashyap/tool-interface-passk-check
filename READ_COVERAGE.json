@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior",
+    "version": "arXiv 2608.11386v1",
+    "url": "https://arxiv.org/pdf/2608.11386",
+    "pdf_sha256": "5fece40cae126d45328187f4831e9d12da71e96fbe4e628e535328bd3b5f6de1"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2.1 Tool Setups",
+    "2.2 Evaluation Protocol",
+    "2.3 Evaluation Dimensions and Metrics",
+    "3.1 Task Resolve Rate",
+    "3.2 Consistency",
+    "3.6 Generalization to Additional Coding Tasks",
+    "5 Conclusion",
+    "Appendix A Formal Definitions of Evaluation Metrics",
+    "Appendix B.1 Performance",
+    "Appendix B.2 Consistency Results with Additional Repeats",
+    "Appendix B.3 Mechanism Analysis (opening paragraphs)"
+  ],
+  "pages_total": 29,
+  "pages_read": 12,
+  "pages_skimmed": 17,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 9, 10, 16, 17, 18],
+  "figures_total": 27,
+  "figures_inspected": ["Table 1", "Table 2", "Table 4", "Figure 1", "Figure 2"],
+  "code": {
+    "repo": "https://github.com/XZ-X/tool-arch-study",
+    "commit": "fd3fbbe111f19afe156942338db2f79dfec4185d",
+    "license": "none at top level; agent_src/ is MIT (ByteDance)",
+    "files_read": [
+      {"path": "scripts/reproduce_from_processed.py", "lines": 40},
+      {"path": "scripts/reproduce_table2.py", "lines": 106},
+      {"path": "README.md", "lines": 64},
+      {"path": "reproduce-paper-results.md", "lines": 67}
+    ]
+  },
+  "excluded": [
+    {"path": "agent_src/", "reason": "agent implementations; the reproduction re-scores released outcomes and does not rerun agents"},
+    {"path": "scripts/reproduce_table4.py and other reproduce_*.py", "reason": "not read in this stage; Table 4 script to be read before it is run"},
+    {"path": "Sections 3.3 to 3.5, 4, Appendices B.4 to E", "reason": "exploration, efficiency, scaffolding and related work; skimmed, not reproduced"}
+  ],
+  "open_questions": [
+    "Table 2 states 65 instances by 10 rollouts per actor and setup; does table2/inputs.json mark unfinished attempts as failures, as reproduce-paper-results.md says?",
+    "pass^k assumes i.i.d. rollouts; the paper reports no confidence interval on the pass^k deltas, so how wide is the task-level bootstrap interval for the Kimi-K2.5 Atomic delta of 0.013 to 0.014?",
+    "figures_total counts 12 figures plus 15 tables from captions in the text extraction; Table 2 and Table 4 were read as extracted text, not as images."
+  ]
+}

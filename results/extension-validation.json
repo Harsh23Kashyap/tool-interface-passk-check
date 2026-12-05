@@ -1,0 +1,181 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/intervals.json": "e736f54aee0b0d8581c88f0791e21b7f230f8cc52f69de1a6cfc52673e35e06c",
+  "../../cache/datasets/tool-arch-study/data/processed/table2/inputs.json": "a9b753bc784c66a7d44b8437482dc482c4dfb884a0c837e23cbec0ab29bfc106"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input hash matches PROTOCOL.md",
+   "ok": true,
+   "detail": "a9b753bc784c66a7d44b8437482dc482c4dfb884a0c837e23cbec0ab29bfc106"
+  },
+  {
+   "name": "receipt records the same input hash",
+   "ok": true,
+   "detail": "receipt-extension.json.gz"
+  },
+  {
+   "name": "receipt exit code 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "row invariants (n_pass, n_repeats)",
+   "ok": true,
+   "detail": "0 of 1170 rows inconsistent"
+  },
+  {
+   "name": "no duplicate rows",
+   "ok": true,
+   "detail": "1170 rows, 1170 unique"
+  },
+  {
+   "name": "split: one 65-instance cohort shared by all 18 cells",
+   "ok": true,
+   "detail": "18 cells, sizes [65], identical=True"
+  },
+  {
+   "name": "1,170 rows",
+   "ok": true,
+   "detail": "1170 rows"
+  },
+  {
+   "name": "membership: 3 actors by 3 k by 5 setups",
+   "ok": true,
+   "detail": "45 of 45 records, extra [], missing []"
+  },
+  {
+   "name": "protocol constants",
+   "ok": true,
+   "detail": "resamples 10000, seed 116, margin 0.03"
+  },
+  {
+   "name": "delta recomputed from raw rows by Eq. 2",
+   "ok": true,
+   "detail": "0 of 45 differ: []"
+  },
+  {
+   "name": "instance and discordant counts",
+   "ok": true,
+   "detail": "0 of 45 differ: []"
+  },
+  {
+   "name": "leave-one-out flag",
+   "ok": true,
+   "detail": "0 of 45 differ: []"
+  },
+  {
+   "name": "interval contains delta and matches own bootstrap within 0.01",
+   "ok": true,
+   "detail": "0 of 45 off: []; largest end gap 0.0077"
+  },
+  {
+   "name": "class follows the protocol rule and own interval",
+   "ok": true,
+   "detail": "0 wrong; 0 differ only at an end within 0.001 of 0 or the margin: []"
+  },
+  {
+   "name": "delta equals printed Table 2 difference within rounding",
+   "ok": true,
+   "detail": "0 of 45 off: []"
+  },
+  {
+   "name": "primary endpoint recount",
+   "ok": true,
+   "detail": "reported {'pairs': 10, 'resolved': 0, 'tie': 0, 'unresolved': 10}, recount {'pairs': 10, 'resolved': 0, 'tie': 0, 'unresolved': 10}, own-bootstrap resolved 0 of 10"
+  },
+  {
+   "name": "positive control flag",
+   "ok": true,
+   "detail": "reported True, recomputed True"
+  },
+  {
+   "name": "primary pairs exclude the development-slice actor",
+   "ok": true,
+   "detail": "qwen3-coder-30b not in the 10 primary pairs"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two setup records (kimi pass^5)",
+   "rejected": true,
+   "failed_checks": [
+    "delta recomputed from raw rows by Eq. 2",
+    "instance and discordant counts",
+    "leave-one-out flag",
+    "interval contains delta and matches own bootstrap within 0.01",
+    "delta equals printed Table 2 difference within rounding"
+   ]
+  },
+  {
+   "name": "score change: delta +0.01 (sonnet bash-hypo pass^5)",
+   "rejected": true,
+   "failed_checks": [
+    "delta recomputed from raw rows by Eq. 2",
+    "delta equals printed Table 2 difference within rounding"
+   ]
+  },
+  {
+   "name": "score change: interval end moved above zero",
+   "rejected": true,
+   "failed_checks": [
+    "interval contains delta and matches own bootstrap within 0.01",
+    "class follows the protocol rule and own interval"
+   ]
+  },
+  {
+   "name": "membership change: one pair record removed",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 3 actors by 3 k by 5 setups"
+   ]
+  },
+  {
+   "name": "membership change: one instance dropped from one actor's raw rows",
+   "rejected": true,
+   "failed_checks": [
+    "split: one 65-instance cohort shared by all 18 cells",
+    "1,170 rows",
+    "delta recomputed from raw rows by Eq. 2",
+    "instance and discordant counts"
+   ]
+  },
+  {
+   "name": "label flip: unresolved to resolved with a consistent primary count",
+   "rejected": true,
+   "failed_checks": [
+    "class follows the protocol rule and own interval",
+    "primary endpoint recount"
+   ]
+  },
+  {
+   "name": "label flip: one raw rollout False to True",
+   "rejected": true,
+   "failed_checks": [
+    "delta recomputed from raw rows by Eq. 2",
+    "instance and discordant counts",
+    "leave-one-out flag"
+   ]
+  },
+  {
+   "name": "label flip: positive control flag",
+   "rejected": true,
+   "failed_checks": [
+    "positive control flag"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0,
+  "primary_endpoint_reported": 0,
+  "positive_control_delta": 0.05946275946275947,
+  "positive_control_own_ci95": [
+   0.009157509157509156,
+   0.121001221001221
+  ],
+  "validator_seed": 2608,
+  "validator_resamples": 10000
+ }
+}

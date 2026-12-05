@@ -1,0 +1,164 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "For Kimi-K2.5 and Sonnet-4.5, 0 of 10 pass^5 differences against BashOnly have a 95 percent paired bootstrap interval that excludes zero, over the paper's 65 instances.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/primary/resolved",
+    "results/extension/intervals.json#/primary/pairs",
+    "results/extension-validation.json#/passed"
+   ],
+   "display_values": [
+    "0",
+    "10",
+    "5",
+    "95",
+    "65"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "None of the 10 is a tie: no interval fits inside the plus or minus 0.03 margin.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/primary/tie",
+    "results/extension/intervals.json#/margin"
+   ],
+   "display_values": [
+    "10",
+    "0.03"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The widest primary gap, Kimi-K2.5 NLSearch minus BashOnly, is -0.031 with interval -0.081 to 0.011.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/by_actor/kimi-k2.5/5/bash-search/delta",
+    "results/extension/intervals.json#/by_actor/kimi-k2.5/5/bash-search/ci95"
+   ],
+   "display_values": [
+    "-0.031",
+    "-0.081",
+    "0.011"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The primary gap closest to resolving, Sonnet-4.5 HypoTrack minus BashOnly, is +0.020 with interval -0.012 to 0.054.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/by_actor/sonnet4.5/5/bash-hypo/delta",
+    "results/extension/intervals.json#/by_actor/sonnet4.5/5/bash-hypo/ci95"
+   ],
+   "display_values": [
+    "+0.020",
+    "-0.012",
+    "0.054"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Each of the 10 primary pairs differs on 8 to 15 of the 65 instances.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/by_actor/kimi-k2.5/5/atomic-common/discordant_instances",
+    "results/extension/intervals.json#/by_actor/sonnet4.5/5/bash-search/discordant_instances"
+   ],
+   "display_values": [
+    "10",
+    "8",
+    "15",
+    "65"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Positive control: Qwen3Coder-30B Atomic minus BashOnly at pass^5 is 0.0595 with interval 0.0091 to 0.1192, resolved.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/by_actor/qwen3-coder-30b/5/atomic-common/delta",
+    "results/extension/intervals.json#/by_actor/qwen3-coder-30b/5/atomic-common/ci95",
+    "results/extension/intervals.json#/positive_control_resolved"
+   ],
+   "display_values": [
+    "5",
+    "0.0595",
+    "0.0091",
+    "0.1192",
+    "30"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "At pass^7 and pass^9, all 20 Kimi-K2.5 and Sonnet-4.5 deltas are also unresolved.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/intervals.json#/by_actor/kimi-k2.5/7",
+    "results/extension/intervals.json#/by_actor/sonnet4.5/9"
+   ],
+   "display_values": [
+    "7",
+    "9",
+    "20",
+    "2.5",
+    "4.5"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Released-output replay: 54 of 54 Table 2 values match at 3 decimals.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline/table2_replay.json#/verdict/exact_3dp"
+   ],
+   "display_values": [
+    "54",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separately written validator passed 18 of 18 checks, rejected 8 of 8 deliberate corruptions and found the same 0 of 10.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/passed",
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "18",
+    "8",
+    "0",
+    "10"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun with the same seed matched 323 of 323 fields exactly.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/byte_identical"
+   ],
+   "display_values": [
+    "323"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Repository-level clustering over 25 repositories, the 30-rollout Table 4 replay and a different-seed rerun are unrun.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "25",
+    "30",
+    "4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c '<prt.integrity.run_with_receipt([environment/.venv/bin/python, scripts/run_extension.py], results/extension/receipt-extension.json.gz, cwd=package)>'",
+ "started": "2026-12-02T01:53:20+0530",
+ "finished": "2026-12-02T01:53:30+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/intervals.json",
+  "results/extension/progress.jsonl",
+  "results/extension/receipt-extension.json.gz"
+ ],
+ "receipts": 1
+}

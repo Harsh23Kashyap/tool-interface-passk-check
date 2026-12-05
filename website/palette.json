@@ -1,0 +1,16 @@
+{"pairs": [
+ {"name": "light ink on paper", "fg": "#1d1b18", "bg": "#f7f4ee", "kind": "text"},
+ {"name": "light muted on paper", "fg": "#5b554c", "bg": "#f7f4ee", "kind": "text"},
+ {"name": "light accent text on paper", "fg": "#a9510d", "bg": "#f7f4ee", "kind": "text"},
+ {"name": "light hairline UI on paper", "fg": "#8f8676", "bg": "#f7f4ee", "kind": "ui"},
+ {"name": "light pass cell on paper", "fg": "#1d1b18", "bg": "#f7f4ee", "kind": "ui"},
+ {"name": "light pressed button text", "fg": "#f7f4ee", "bg": "#1d1b18", "kind": "text"},
+ {"name": "light band text", "fg": "#1d1b18", "bg": "#ece6da", "kind": "text"},
+ {"name": "dark ink on ground", "fg": "#ede8de", "bg": "#17150f", "kind": "text"},
+ {"name": "dark muted on ground", "fg": "#b3aa9b", "bg": "#17150f", "kind": "text"},
+ {"name": "dark accent text on ground", "fg": "#e8935a", "bg": "#17150f", "kind": "text"},
+ {"name": "dark hairline UI on ground", "fg": "#7d7466", "bg": "#17150f", "kind": "ui"},
+ {"name": "dark pass cell on ground", "fg": "#ede8de", "bg": "#17150f", "kind": "ui"},
+ {"name": "dark pressed button text", "fg": "#17150f", "bg": "#ede8de", "kind": "text"},
+ {"name": "dark band text", "fg": "#ede8de", "bg": "#27241c", "kind": "text"}
+]}

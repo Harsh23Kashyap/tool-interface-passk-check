@@ -1,0 +1,68 @@
+{
+ "actor": "qwen3-coder-30b",
+ "k": 5,
+ "resamples": 2000,
+ "seed": 20261202,
+ "pairs": {
+  "atomic-common": {
+   "delta": 0.05946275946275947,
+   "ci95": [
+    0.008485958485958485,
+    0.11794871794871795
+   ],
+   "excludes_zero": true,
+   "discordant_instances": 10,
+   "instances": 65,
+   "sd_delta": 0.23172751977898126,
+   "mde_80pct_power": 0.08047833195584418
+  },
+  "bash-search": {
+   "delta": 0.0047008547008547015,
+   "ci95": [
+    -0.01800976800976801,
+    0.03412698412698413
+   ],
+   "excludes_zero": false,
+   "discordant_instances": 9,
+   "instances": 65,
+   "sd_delta": 0.1106279664633753,
+   "mde_80pct_power": 0.038420789283600106
+  },
+  "bash-hypo": {
+   "delta": -0.00634920634920635,
+   "ci95": [
+    -0.033638583638583644,
+    0.01800976800976801
+   ],
+   "excludes_zero": false,
+   "discordant_instances": 10,
+   "instances": 65,
+   "sd_delta": 0.10558332279578986,
+   "mde_80pct_power": 0.03666879837606305
+  },
+  "bash-scratchpad": {
+   "delta": -0.016666666666666666,
+   "ci95": [
+    -0.041086691086691086,
+    0.001098901098901099
+   ],
+   "excludes_zero": false,
+   "discordant_instances": 9,
+   "instances": 65,
+   "sd_delta": 0.08495628751893153,
+   "mde_80pct_power": 0.02950508560746643
+  },
+  "py-interface": {
+   "delta": -0.030280830280830284,
+   "ci95": [
+    -0.061660561660561664,
+    -0.003663003663003663
+   ],
+   "excludes_zero": true,
+   "discordant_instances": 12,
+   "instances": 65,
+   "sd_delta": 0.12112267492639474,
+   "mde_80pct_power": 0.04206557274424497
+  }
+ }
+}

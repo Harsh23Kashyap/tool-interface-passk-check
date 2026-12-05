@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-116-bench"],
+  "steps": [
+    {"name": "open Sonnet-4.5 HypoTrack at pass^5", "actions": [{"select": ["#actor", "sonnet4.5"]}, {"select": ["#setup", "bash-hypo"]}, {"select": ["#k", "5"]}], "expect": [{"text": ["#readout", "Sonnet-4.5, HypoTrack minus BashOnly, pass\\^5"]}, {"text": ["#readout", "unresolved"]}]},
+    {"name": "pin and compare with the Qwen3Coder-30B Atomic control", "actions": [{"click": "#pin"}, {"select": ["#actor", "qwen3-coder-30b"]}, {"select": ["#setup", "atomic-common"]}], "expect": [{"text": ["#compare", "Pinned"]}, {"text": ["#compare", "resolved"]}]},
+    {"name": "open the method disclosure", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "#pin"}, {"select": ["#setup", "bash-hypo"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file} website/dist/data.json"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 5
+}
